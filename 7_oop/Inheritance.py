@@ -53,6 +53,17 @@ print(jack.sound())  # Jack makes a sound, then Jack barks woof! woof!! woof!!!
 
 # There's also multiple inheritance, where a child class can inherit from more than one parent class.
 
+# class Parent:
+#     # Attributes and methods for Parent
+
+# class Child:
+#     # Attributes and methods for Child
+
+# class GrandChild(Parent, Child):
+#     # GrandChild inherits from both Parent and Child
+#     # GrandChild can combine or override behavior from each
+
+
 class Walker:
     def walk(self):
         return 'I can walk on land'
